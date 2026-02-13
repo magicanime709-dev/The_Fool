@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <nav><a href="home.html">Home</a></nav>
+        <nav><a href="about.html">About</a></nav>
+        <nav><a href="contact.html">Contact</a></nav>
+        <nav><a href="login.html">Login</a></nav>
+    </header>
+
+     <main>
+        <h1>Login page</h1>
+        <form action="post">
+            <div><label for="name">Your name:</label>
+                <input type="text" name="name" placeholder="Enter your name">
+            </div>
+            <div><label for="email">Your email:</label>
+                <input type="text" name="email" placeholder="Enter your email">
+            </div>
+            <div><label for="phone">Your phone:</label>
+                <input type="text" name="phone" placeholder="Enter your phone">
+            </div>
+            <div>
+                <p>Your Gender:</p><input type="radio" name="gender" id="male">
+                <label for="male">male</label>
+                <input type="radio" name="gender" id="female">
+                <label for="female">female</label>
+            </div>
+            <div>
+                <p>Your hobbies:</p>
+                <input type="checkbox" name="hobbies" id="sports">
+                <label for="sports">sports</label>
+                <input type="checkbox" name="hobbies" id="music">
+                <label for="music">music</label>
+                <input type="checkbox" name="hobbies" id="reading">
+                <label for="reading">reading</label>
+            </div>
+            <div><label for="message"> About you:</label>
+                <textarea name="message" id="message" cols="30" rows="10"
+                placeholder="Enter your message...."></textarea>
+            </div>
+            <div>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Debitis quisquam ab non cupiditate, nisi soluta eos autem sunt officiis nemo deleniti, ex asperiores repellendus! Culpa magni, doloremque beatae id ut reprehenderit maiores incidunt sequi.</p>
+                <label for="checkbox">I agree to the terms and conditions</label>
+                <input type="checkbox" name="checkbox" id="checkbox" required>
+            </div>
+            <div><input type="submit" value="Submit"></div>
+        </form>
+
+
+    </main>
+</body>
+</html>
